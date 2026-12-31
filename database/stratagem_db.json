@@ -1011,6 +1011,22 @@
                     "shield_piercer",
                     "[2,1,3,4,2,1]",
                     2107
+                ],
+                [
+                    4153,
+                    "Buzzard Mini-Nuke Strike",
+                    "“秃鹫”迷你核打击",
+                    "buzzard_mini_nuke_strike",
+                    "[1,3,2,2,1,1]",
+                    1109
+                ],
+                [
+                    4154,
+                    "Buzzard Napalm Barrage",
+                    "“秃鹫”凝固汽油弹火力网",
+                    "buzzard_napalm_barrage",
+                    "[1,3,3,4,2,2]",
+                    1110
                 ]
             ]
         }
